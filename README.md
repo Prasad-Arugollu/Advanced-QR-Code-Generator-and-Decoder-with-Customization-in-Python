@@ -1,0 +1,1 @@
+# Advanced-QR-Code-Generator-and-Decoder-with-Customization-in-Python
